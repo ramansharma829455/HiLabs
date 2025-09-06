@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtual environments
+.virtualenv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+output/*.xlsx
+!output/.gitkeep
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Windows
+*.lnk
